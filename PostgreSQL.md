@@ -51,6 +51,7 @@ List all users and roles in postgresql:
 
 
 List privilages of each user:  
+
     ` SELECT `
         `grantee, `
         `table_schema, `
