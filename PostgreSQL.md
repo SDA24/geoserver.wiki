@@ -2,7 +2,7 @@
 
 Switching database after connecting:
 
-    ` \c database_name`
+ `    \c database_name`
 
 
 ***
