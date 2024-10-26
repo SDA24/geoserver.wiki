@@ -2,7 +2,7 @@
 
 Switching database after connecting:
 
- `    \c database_name`
+ `\c database_name`
 
 
 ***
@@ -10,7 +10,7 @@ Switching database after connecting:
 
 List the tables:
 
-    ` \dt`
+    `\dt`
 
 
 ***
@@ -18,7 +18,7 @@ List the tables:
 
 Create new user:
 
-    ` CREATE USER <username> WITH PASSWORD '<password>';`
+    `CREATE USER <username> WITH PASSWORD '<password>';`
 
 
 ***
@@ -26,9 +26,9 @@ Create new user:
 
 Grant privilages to user:
 
-    ` GRANT CONNECT ON DATABASE <database_name> TO <username>;`
-    ` GRANT USAGE ON SCHEMA public TO <username>;`
-    ` GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO <username>;`
+    `GRANT CONNECT ON DATABASE <database_name> TO <username>;`
+    `GRANT USAGE ON SCHEMA public TO <username>;`
+    `GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO <username>;`
 
 
 ***
@@ -36,7 +36,7 @@ Grant privilages to user:
 
 Change:
 
-   ` ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO <username>;`
+   `ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO <username>;`
 
 
 ***
@@ -44,7 +44,7 @@ Change:
 
 List all users and roles in postgresql:  
 
-    ` SELECT rolname, rolsuper, rolcreaterole, rolcreatedb, rolcanlogin FROM pg_roles;`
+    `SELECT rolname, rolsuper, rolcreaterole, rolcreatedb, rolcanlogin FROM pg_roles;`
 
 
 ***
@@ -52,7 +52,7 @@ List all users and roles in postgresql:
 
 List privilages of each user:  
 
-    ` SELECT `
+    `SELECT `
         `grantee, `
         `table_schema, `
         `table_name, `
@@ -68,7 +68,7 @@ List privilages of each user:
 
 View privilages for a user on tables:  
 
-    ` SELECT `
+    `SELECT `
         `grantee, `
         `table_schema, `
          `table_name, `
@@ -84,4 +84,4 @@ View privilages for a user on tables:
 
 Change password for specific user:  
 
-    ` ALTER USER <username> WITH PASSWORD '<new_password>';`
+    `ALTER USER <username> WITH PASSWORD '<new_password>';`
